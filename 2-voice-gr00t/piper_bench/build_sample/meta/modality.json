@@ -1,0 +1,44 @@
+{
+  "state": {
+    "arm_1": {
+      "start": 0,
+      "end": 3,
+      "original_key": "observation.state"
+    },
+    "arm_2": {
+      "start": 4,
+      "end": 6,
+      "original_key": "observation.state"
+    },
+    "gripper": {
+      "start": 6,
+      "end": 7,
+      "original_key": "observation.state"
+    }
+  },
+  "action": {
+    "arm_1": {
+      "start": 0,
+      "end": 3,
+      "original_key": "action"
+    },
+    "arm_2": {
+      "start": 3,
+      "end": 5,
+      "original_key": "action"
+    },
+    "gripper": {
+      "start": 5,
+      "end": 6,
+      "original_key": "action"
+    }
+  },
+  "video": {
+    "external_camera": {
+      "original_key": "observation.images.external_camera"
+    },
+    "wirst_camera": {
+      "original_key": "observation.images.wirst_camera"
+    }
+  }
+}

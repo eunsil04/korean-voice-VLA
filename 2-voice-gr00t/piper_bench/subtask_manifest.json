@@ -1,0 +1,561 @@
+{
+ "repo": "khb2439/capstone-gr00t-n1d7-lelab-subtask-30k-orin",
+ "revision": "043536fc65710b0f24a595d89dcaa29b3683e59c",
+ "files": {
+  "checkpoint-10000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "74271673e8212bb282f8ba617200acbfa97deaa1904d847edab5d694b08ae844",
+    "blob": "462346f25bcf734c640b403bd8f5ef8342757e5b"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "e9e4b4d38d55fad254226ac8590332bdaa2d093183a4c7ca9fce393382f5e471",
+    "blob": "3a492f923479c956647addb38ef41f4072daabf5"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-12000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "8d3ea41a6f98fba14307590d69d792d7a9f2643d7b711a63fdb11585b1aff511",
+    "blob": "edfddacd4b859f84d5451d2450a5975478334287"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "09eca11396f1d5d04adbe0542e1b278099c8fdd095935328393e319919b3dc4d",
+    "blob": "a01acd84d5861186b217e14107d082e1c6016002"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-14000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "464c3a30df0f17bcb644bf478a8006dd8ec72860acadb930ec74a4a07bcaab29",
+    "blob": "dd4040c2c8e88690a591f850a31a06035668f72a"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "192d607df1cbe594bd0244443546713f461a29467b4ef2410086a5c353b9534d",
+    "blob": "28d06920d016f314c41f5004c776af9dd9160e5c"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-16000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "ac2f7de1d36d032658dbbc0b997dd118d194c0324a5eb69c58592c4263dc6839",
+    "blob": "ce1fe673e08a4878e4edb38ba888f650ed0607b3"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "db7d31363e606c8553c11cfff3aa942c34444153a6439e8856d99499285500bb",
+    "blob": "ece30e934df0a5f8fc027bb61aefbe1b7c585b8b"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-18000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "a09a074a9b9f3bae871ca80a62c1d9c9a162095ffff10c40148c13f3901d40fb",
+    "blob": "078923bc0f11399725de8db8a7cfc984aac17141"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "e52d2827fabffd03231a6f1315f147e9d66c2276ba337b5b41de9c619978d250",
+    "blob": "63d7646dbd0627107719aa6e5e12dc0d80415022"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-2000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "c9023e029d6084d22903d2c097ad10adc77d230b9afc15e56105b53d4365a046",
+    "blob": "37e49d7ab6fd1781195acae4120b3fb02f26139f"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "018d3d6315d01aeb7f17cb6449f5674458be823b3748721755038c2dce4be819",
+    "blob": "3e33dd30d8ea4e90c1200a7d0717bd5ef5ac1179"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-20000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "d26b857efe26f2d435a95fddd2af7837800cdb25c32b11d1f53ece44b2cef9f9",
+    "blob": "f1f70d7314eb86ca0a0cdae2157c6c9289764d10"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "6d3c13d66b4430bd5105cec71e6fff0c73dd789c01394d8117424d6560be5910",
+    "blob": "bed2b88f1edb40b74cd7514827ea15d5c6d3f269"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-22000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "cf14cc4a585764ee5dd20ab2b394c654ae61cb365023e76f16e546a0b5e4f0d2",
+    "blob": "d5bcdefc33f02855ee351d17f27e193e19994bb4"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "0bdf57a123012b5f3bae1e35397c0ec60ab490a42fafb9f1397719cbe5195e3f",
+    "blob": "5ccbe51fd0e62aed5103079025d03ef7ad13d073"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-24000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "34a1b9888482737eb0b23abbb58c59e8886aac70a8b71fb76be9f66f2a546898",
+    "blob": "2debb2f618f9973dd4b85c54e7ce8caf04d202db"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "90c2c3b56baed03f2a094e6d538a8f976e71b27f94053c4fc26362ada9337e72",
+    "blob": "ce2a674b94106dc0dfa50675b58fb907a193803f"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-26000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "55d800b739f216566b98ce2611545cc7b0729c8ca6f170d38ea8223dee16b15f",
+    "blob": "546c72bc77449c5b94f1ec874198f1a0264409d4"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "8fa21f08e4718c49e1e83f84b49972df2530a09b4a7b79584519fe5b61eef011",
+    "blob": "cfa253ebc70541370b8826c35987ad63197d0e1b"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-28000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "77fd0d7ec5dd5c612ca9db77059a0742992df664a52c3878d5513e752c836b7a",
+    "blob": "600002e0b3529ea748283f22a91a5de6a3fcf1a8"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "15823e9d8d4618c0dbeed7b8032390f9364c561e74cc89803a155e9088f458cf",
+    "blob": "9ad43560544b28e56293764365f6eaf659e82c8f"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-30000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "321309cf1fd73c3927da84583380ae3500d57298657621eb16b0422cba5f19de",
+    "blob": "ed87328c2e8483c24f7268bfcbfe19b2ab0020d2"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "da3c8cac26750439c3e22ec86c2687a93ef37c4fd58978ffcc5b82d6f138a875",
+    "blob": "bd0b3761f2b05260ccd1e56f67150c439a208260"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-4000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "7104f4942aa0e454249a9c4af5effa1271937357fcca8191f1f65bafe24838fe",
+    "blob": "71f04571c085e95f2a1b48cb9287f15fd710a5a2"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "2a1bce7e02ec6195326c8465865a98a0978c406817ffd9d0493c2f986aebb156",
+    "blob": "ae49a46a996a7fc36795f053937634c625bb2707"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-6000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "340401cc50ecd597421e3a92c629348abce0ae3f78a737b0777c47ce0beb66ff",
+    "blob": "51fa9c3277d087d6451a6b13fdac6cd5579a65ab"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "963e2a5faa0d055e3e4ae91eacbbf39a0e30c005a296f7d0dffa9e1159b0977b",
+    "blob": "d621f71a13a76fa4eb0700ab62a06a0e50c5434d"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-8000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "5626169fe2356955e0de973812fc44d99f04754ae130f848c1f966e247776899",
+    "blob": "29fc7033e96aede13c11f7010ab0519543d3751e"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "03f9293cc32c476b3b3bab36a99b5721122661f93d29d7590e9620619fb5c3ea",
+    "blob": "bdb73df3e033c534bcdc37e2b8cf528b4704e3ae"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26727,
+    "sha256": null,
+    "blob": "02aafef17ca4a9e719a2872af33627de0b5b4af1"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  }
+ }
+}

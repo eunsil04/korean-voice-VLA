@@ -1,0 +1,11 @@
+{
+  "source": "/mnt/ssd/piper-vla/datasets/local/bottle_20261118_180803",
+  "episode": 0,
+  "frames": [
+    0,
+    31
+  ],
+  "video": "decoded YUV frame hashes matched for both cameras",
+  "prompt_source": "Recorded episode task, also listed in khb2439/2026-11-23",
+  "sub_task_source": "Subtask model card example, assigned to this build sample"
+}

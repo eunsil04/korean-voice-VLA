@@ -1,0 +1,16 @@
+# Optional: run the dashboard as a systemd user service on the Jetson (starts at login).
+#   cp scripts/armstrong-dashboard.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now armstrong-dashboard
+[Unit]
+Description=ArmStrong exhibition dashboard (read-only monitor)
+
+[Service]
+WorkingDirectory=/mnt/ssd/sy
+ExecStart=/usr/bin/python3 -u /mnt/ssd/sy/server/dashboard.py --config /mnt/ssd/sy/config.json
+Nice=10
+IOSchedulingClass=idle
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

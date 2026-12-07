@@ -1,0 +1,15 @@
+{
+  "_comment": "ArmStrong dashboard settings. Values here override server/dashboard.py DEFAULTS. bench_dir is replaced automatically by PIPER_BENCH_DIR of the running Piper panel.",
+  "host": "0.0.0.0",
+  "port": 8765,
+  "tap_port": 47811,
+  "bench_dir": "/mnt/ssd/gr00t-piper-bench-2026-11-26",
+  "voice_log": "/mnt/ssd/voice-gr00t/voice.log",
+  "live_dir": "/dev/shm/piper-bench-1000-station",
+  "camera_profile": "/mnt/ssd/piper-vla/.runtime/lelab-state/robots/piper-so101.json",
+  "cameras": {
+    "fpv": {"file": "d405_rgb.png", "profile_name": "wirst_camera"},
+    "tpv": {"file": "usb_front.png", "profile_name": "external_camera"}
+  },
+  "retry_msg": "다시 한 번 말씀해주세요"
+}

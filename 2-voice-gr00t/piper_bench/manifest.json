@@ -1,0 +1,53 @@
+{
+  "repo": "khb2439/2026-11-26",
+  "revision": "a5a27505c4f8a8cbc8ee90dd7bec6c729368a790",
+  "files": {
+    "checkpoint-20000": {
+      "config.json": {
+        "size": 2147,
+        "sha256": null,
+        "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+      },
+      "embodiment_id.json": {
+        "size": 2226,
+        "sha256": null,
+        "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+      },
+      "model-00001-of-00002.safetensors": {
+        "size": 4990519232,
+        "sha256": "15e663ffa53523d7f2e208bd3f286ef8052e70e31b3f54e174985e182699e370",
+        "blob": "29bb0f0b6c7a64109b1fbd6c16c06bafd146377a"
+      },
+      "model-00002-of-00002.safetensors": {
+        "size": 1919980184,
+        "sha256": "462c56621ca513000177c3c3461dfa44ab98b2ae531c9a861974c82296e6fe0c",
+        "blob": "003d9a42990559837f3c6b05517c69208df03a80"
+      },
+      "model.safetensors.index.json": {
+        "size": 104985,
+        "sha256": null,
+        "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+      },
+      "processor_config.json": {
+        "size": 26723,
+        "sha256": null,
+        "blob": "676d6dbc4a33621b3e96fbd3d2d570eeeb5a5215"
+      },
+      "statistics.json": {
+        "size": 4316570,
+        "sha256": null,
+        "blob": "da012061aa3eb30357065266d9871c312bda3749"
+      },
+      "trainer_state.json": {
+        "size": 280743,
+        "sha256": null,
+        "blob": "e02d22d99c6d41da483c9f3e0d0e52af751f9d73"
+      },
+      "wandb_config.json": {
+        "size": 73,
+        "sha256": null,
+        "blob": "8cc29abb1d1e85fb705562a41bae80fb2c5b0231"
+      }
+    }
+  }
+}

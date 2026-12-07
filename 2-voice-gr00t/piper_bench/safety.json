@@ -1,0 +1,88 @@
+{
+  "tool_length_mm": 135.8,
+  "min_tool_z_mm": -9,
+  "min_flange_z_mm": 45,
+  "stall": {
+    "lead_units": 6,
+    "speed_units_s": 3,
+    "hold_s": 0.4,
+    "release_lead_units": 3
+  },
+  "max_motor_current_ma": null,
+  "motor_current_hold_s": 0.2,
+  "return_home": {"speed_percent": 50, "lift_tool_z_mm": 250},
+  "start_pose": {
+    "Put the barley tea bottle in the box": {
+      "joint_1.pos": 0.5,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 98.1,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 13.4,
+      "joint_6.pos": 0.0,
+      "gripper.pos": 2.7
+    },
+    "Put the cola can in the box": {
+      "joint_1.pos": 5.1,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 100.0,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 10.8,
+      "joint_6.pos": 1.5,
+      "gripper.pos": 3.2
+    },
+    "Put all the chocolate bars in the drawer": {
+      "joint_1.pos": 6.7,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 100.0,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 17.9,
+      "joint_6.pos": 0.9,
+      "gripper.pos": 3.5
+    },
+    "Put the gum bottle in the box": {
+      "joint_1.pos": 6.2,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 77.6,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 67.9,
+      "joint_6.pos": 9.2,
+      "gripper.pos": 3.1
+    },
+    "Put the pencil case in the box": {
+      "joint_1.pos": 1.1,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 91.4,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 31.1,
+      "joint_6.pos": 3.7,
+      "gripper.pos": 3.1
+    },
+    "Put the tape in the box": {
+      "joint_1.pos": 2.9,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 100.0,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 10.0,
+      "joint_6.pos": 0.6,
+      "gripper.pos": 3.5
+    },
+    "default": {
+      "joint_1.pos": 4.2,
+      "joint_2.pos": -100.0,
+      "joint_3.pos": 100.0,
+      "joint_4.pos": 0.0,
+      "joint_5.pos": 16.4,
+      "joint_6.pos": 1.4,
+      "gripper.pos": 3.3
+    }
+  },
+  "source": {
+    "return_home": "Operator-selected common default return: lift tool point to 250 mm, then rotate base and restore at 50% of joint speed limits.",
+    "tool_length_mm": "piper_description URDF: finger joints sit 0.1358 m from the flange along the gripper axis",
+    "min_tool_z_mm": "Table level in the 11/18 training sessions is about +2 mm for this tool point (plane fit over 359 episodes). -9 mm is about 11 mm below that training-session reference.",
+    "min_flange_z_mm": "Lowest demonstrated flange height is 54.5 mm.",
+    "stall": "No demonstration episode triggers these thresholds (lead > 6 units while slower than 3 units/s for 0.4 s).",
+    "max_motor_current_ma": "Not set: no measured baseline yet. Trial logs now record motor_current per tick; choose a limit from them (one number or six).",
+    "start_pose": "Median first-frame state of each task's 11/18 sessions: joint_1..joint_6, gripper (normalized units). joint_4 is kept at 0."
+  }
+}

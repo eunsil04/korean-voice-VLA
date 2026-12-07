@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+hf_cache/
+out*/
+run/
+*.log
+*.pid
+*.lock
+*.bak*
+*.orig*

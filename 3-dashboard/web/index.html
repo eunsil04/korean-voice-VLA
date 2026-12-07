@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArmStrong · Voice-Controlled VLA Robot System</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M10 40h22M15 34h12v6H15zM21 34 16 20l15-9m0 0 8 6' fill='none' stroke='%23111' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arm" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 42h24"/><path d="M12 42v-6h14v6"/><path d="M19 36 14 21l16-10"/><path d="M30 11l7 5"/><path d="M37 16l4-4M37 16l1 6"/><circle cx="14" cy="21" r="3.5"/><circle cx="30" cy="11" r="3.5"/></g></symbol>
+    <symbol id="i-mic" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><rect x="17" y="5" width="14" height="25" rx="7"/><path d="M10 23a14 14 0 0 0 28 0M24 37v7"/></g></symbol>
+    <symbol id="i-wave" viewBox="0 0 48 48"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M8 20v8M15 15v18M22 9v30M29 15v18M36 19v10M42 22v4"/></g></symbol>
+    <symbol id="i-trans" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10h20M16 6v4M22 10c-2 8-7 14-14 17M12 16c3 5 7 8 12 10"/><path d="M26 42l8-20 8 20M29 35h10"/></g></symbol>
+    <symbol id="i-cube" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M24 5 41 14v20L24 43 7 34V14z"/><path d="M7 14l17 9 17-9M24 23v20"/></g></symbol>
+    <symbol id="i-hand" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 26V10a3 3 0 0 1 6 0v12M23 21V7a3 3 0 0 1 6 0v14M29 21V9a3 3 0 0 1 6 0v15M35 23v-7a3 3 0 0 1 6 0v12c0 9-6 16-15 16h-1c-5 0-8-2-11-6l-7-9a3 3 0 0 1 5-4l3 3"/></g></symbol>
+    <symbol id="i-sync" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18h28l-7-7M40 30H12l7 7"/></g></symbol>
+    <symbol id="i-done" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M15 24.5l6 6 12-13"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<div id="stage">
+  <header id="top">
+    <div class="brand">
+      <span class="logo">ArmStrong</span>
+      <span class="sep"></span>
+      <span class="subtitle" id="t-subtitle">한국어 음성 기반 로봇 시연 시스템</span>
+    </div>
+    <div class="top-right">
+      <nav class="tabs" id="tabs">
+        <button data-mode="demo">Demo</button>
+        <button data-mode="teleop">Teleoperation</button>
+      </nav>
+      <span class="pill demo"><i class="dot"></i><span id="t-live">LIVE DEMO</span></span>
+      <span id="sys-pill" class="pill sys warn" title=""><i class="dot"></i><span id="sys-text">CONNECTING</span></span>
+    </div>
+  </header>
+
+  <section id="upper">
+    <div class="hero">
+      <h1 id="t-title">듣고, 이해하고,<br>움직이는 로봇</h1>
+      <p id="t-desc">한국어 음성 명령을 이해하고,<br>실제 작업을 수행하는 로봇 시스템입니다.</p>
+      <div class="dash"></div>
+      <div class="recent">
+        <div class="mini-label" id="t-history">최근 명령 기록</div>
+        <ol id="history"></ol>
+      </div>
+    </div>
+
+    <div class="cam" data-cam="fpv">
+      <img alt="로봇 손목 카메라 실시간 영상" data-src="/stream/fpv">
+      <div class="cam-label"><b>ROBOT VIEW</b><span>로봇이 보는 화면</span></div>
+      <span class="live-pill"><i class="dot"></i><span class="live-text">LIVE</span></span>
+      <div class="cam-caption">GR00T 입력 영상 · <span class="fps">–</span></div>
+      <div class="cam-overlay"><div class="ov-title">카메라 신호 없음</div><div class="ov-detail"></div></div>
+    </div>
+
+    <div class="cam" data-cam="tpv">
+      <img alt="외부 카메라 실시간 영상" data-src="/stream/tpv">
+      <div class="cam-label"><b>EXTERNAL VIEW</b><span>로봇의 작업 화면</span></div>
+      <span class="live-pill"><i class="dot"></i><span class="live-text">LIVE</span></span>
+      <div class="cam-caption">GR00T 입력 영상 · <span class="fps">–</span></div>
+      <div class="cam-overlay"><div class="ov-title">카메라 신호 없음</div><div class="ov-detail"></div></div>
+    </div>
+  </section>
+
+  <div class="rule"></div>
+
+  <section id="lower">
+    <div class="voice">
+      <div class="mic-row">
+        <div id="mic-circle" class="mic-circle"><svg><use id="t-in-icon" href="#i-mic"/></svg></div>
+        <div class="mic-side">
+          <div id="wave" class="wave"></div>
+          <div id="mic-text" class="mic-text">–</div>
+        </div>
+      </div>
+      <div class="label" id="t-input">음성 입력</div>
+      <div id="ko" class="ko">–</div>
+      <div id="en" class="en">–</div>
+    </div>
+
+    <div class="vline"></div>
+
+    <div class="process">
+      <div class="label">PROCESS</div>
+      <div class="steps">
+        <div class="step" id="s1"><i class="badge"></i><svg><use href="#i-wave"/></svg><b>음성 인식</b><small>(Qwen3-ASR)</small><em></em></div>
+        <span class="arrow">→</span>
+        <div class="step" id="s2"><i class="badge"></i><svg><use href="#i-cube"/></svg><b>로봇 동작</b><small>(VLA / GR00T N1.7)</small><em></em></div>
+        <span class="arrow">→</span>
+        <div class="step" id="s3"><i class="badge"></i><svg><use href="#i-done"/></svg><b>완료</b><small>(실행 종료)</small><em></em></div>
+      </div>
+    </div>
+
+    <div class="vline"></div>
+
+    <div class="robot">
+      <div class="label">ROBOT STATUS</div>
+      <div id="state-badge" class="state idle"><svg><use href="#i-arm"/></svg><span id="state-text">Idle</span></div>
+      <div id="bar" class="bar"><i></i></div>
+      <div id="timeline" class="timeline">–</div>
+      <div class="fields">
+        <div><span id="t-f1">작업</span><b id="task">–</b></div>
+        <div><span id="t-f2">대상 물체</span><b id="obj">–</b></div>
+        <div><span id="t-f3">목표 위치</span><b id="dst">–</b></div>
+      </div>
+      <div id="result" class="result"></div>
+    </div>
+
+    <div class="sim" id="sim">
+      <div class="sim-head"><span class="label">실시간 로봇 동작</span><span id="sim-coord" class="sim-coord"></span></div>
+      <div id="sim-view" class="sim-view"></div>
+      <div id="sim-caption" class="sim-caption">대기 자세 · 격자 100 mm · 조작이 시작되면 실제 움직임이 표시됩니다</div>
+    </div>
+  </section>
+</div>
+<script src="app.js"></script>
+<script type="module" src="sim.js"></script>
+</body>
+</html>

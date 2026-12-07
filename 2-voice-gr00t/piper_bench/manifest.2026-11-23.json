@@ -1,0 +1,154 @@
+{
+ "repo": "khb2439/2026-11-23",
+ "revision": "7447c1ba3c427bfba7b70cbaa951a06a1d6f1505",
+ "files": {
+  "checkpoint-2000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "badbca60a8cfc88c159fa21e017975ff30b45259fdf3deeca03265dfe4a017cf",
+    "blob": "9f16de73b383c654d05e06cbc7a4fd5dbac3367f"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "ef9c7da13465eb44b730a650492e5451249a896e4ac161e1560388cee1a7d53b",
+    "blob": "e21aef377df01dd582574a895be587ba8d67068d"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26723,
+    "sha256": null,
+    "blob": "676d6dbc4a33621b3e96fbd3d2d570eeeb5a5215"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-4000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "379430e50f12c98e32da7fc018fedf4488e89819a46ac0b636e92f12df569ccf",
+    "blob": "dbd20a1206d25581e9846f0a1d30c6dff5421857"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "fb8976dad726bad11df73c9d5c8ef77de4315d2e5e285cf9d52601605be750bb",
+    "blob": "f91cb4dd2be750911a51785753ec251c04f4dac1"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26723,
+    "sha256": null,
+    "blob": "676d6dbc4a33621b3e96fbd3d2d570eeeb5a5215"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-6000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "99eabd994b4127104d3900d26af6f784a953d2c83cbcc213614e884fb00b921a",
+    "blob": "52b9b0e9c027ba97f1796c310e0263dfae1256c2"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "c50f362dc66a5a9a61b52a87f7da3bb98f3fe0668e91a0993451b5a902511e23",
+    "blob": "ec29aaabb79f95bc04a99d8cda5b7fc3b196239c"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26723,
+    "sha256": null,
+    "blob": "676d6dbc4a33621b3e96fbd3d2d570eeeb5a5215"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  },
+  "checkpoint-8000": {
+   "config.json": {
+    "size": 2147,
+    "sha256": null,
+    "blob": "c435ae135b5416de0a26d5ce67c9953c17d2ca35"
+   },
+   "embodiment_id.json": {
+    "size": 2226,
+    "sha256": null,
+    "blob": "7ad40e4ed07fa66fbaac163c56f86a6110f9fb86"
+   },
+   "model-00001-of-00002.safetensors": {
+    "size": 4990519232,
+    "sha256": "c65ecefede7c770c83412481667df072920db0fd4f22ebb1733c628ab9e5cafd",
+    "blob": "d4d87258c2c4ccf8487feabf79e57bece85b4a9c"
+   },
+   "model-00002-of-00002.safetensors": {
+    "size": 1919980184,
+    "sha256": "fd3e52f4cf4efe2bce23d36d2eab6668c2c25c4e62b4a6ff5be2a75f8542ce53",
+    "blob": "f5740a875945e71033925f7b7c0df9e9f23d357b"
+   },
+   "model.safetensors.index.json": {
+    "size": 104985,
+    "sha256": null,
+    "blob": "4761851d9515098ac203474f61221a26cd3a98b6"
+   },
+   "processor_config.json": {
+    "size": 26723,
+    "sha256": null,
+    "blob": "676d6dbc4a33621b3e96fbd3d2d570eeeb5a5215"
+   },
+   "statistics.json": {
+    "size": 4316579,
+    "sha256": null,
+    "blob": "039d8d203ae96c18618e48e4649bdcf199bff6bc"
+   }
+  }
+ }
+}
